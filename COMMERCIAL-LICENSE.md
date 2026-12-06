@@ -1,7 +1,5 @@
 # Commercial License – Hebrew Date Picker
 
-> **Template.** Fill in the remaining `[ … ]` fields (support, payment link) and have a lawyer review the text before you sell licenses.
-
 Hebrew Date Picker is free for **noncommercial** use under the PolyForm Noncommercial License 1.0.0 (see [LICENSE.md](LICENSE.md)).
 **Any other use needs a commercial license** from Eli Gohar.
 
@@ -22,7 +20,7 @@ Not sure? Write to eligohar85@gmail.com. A business may evaluate the extension f
 1. **Use.** The licensee may install and use the extension in any number of Qlik Sense apps of **one organization** (one Qlik Cloud tenant, or one client-managed Qlik Sense site), for the organization's own business purposes.
 2. **Changes.** The licensee may change the extension for its own use. A changed version stays under this license.
 3. **Updates.** All updates and bug fixes released while the subscription is active.
-4. **Support.** [Email support, best effort, response within N business days].
+4. **Support.** By email at eligohar85@gmail.com, with a reply within 2 business days (Sunday–Thursday, excluding Israeli holidays).
 5. **Term: annual subscription.** The license runs for 12 months from the payment date and renews each year when the next yearly fee is paid. If the subscription is not renewed, the license ends at the end of the paid year, and the licensee must stop using the extension and remove it from its apps.
 
 ## What it does not allow
@@ -42,7 +40,12 @@ Licenses are billed per year. For a quote, write to eligohar85@gmail.com with yo
 
 ## How to buy
 
-[Payment link, or write to eligohar85@gmail.com]. After payment you get an invoice and a license confirmation with the organization's name and the subscription period; keep it as proof of license.
+1. Write to eligohar85@gmail.com with your organization's name and the number of Qlik tenants or sites.
+2. You receive a quote, and then an invoice for the first year.
+3. Pay the invoice by bank transfer, within the payment terms written on it.
+4. After payment you get a license confirmation with the organization's name and the subscription period; keep it as proof of license.
+
+Each following year you receive an invoice for the renewal before the subscription ends.
 
 ## Warranty and liability
 
